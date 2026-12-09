@@ -14,8 +14,8 @@ This repository contains a minimal Blazor application that demonstrates how to i
 
 ## Prerequisites
 
-- Visual Studio 2022 (or later).
-- .NET SDK compatible with the solution (use the version targeted by the project).
+- Visual Studio 2026 (or Visual Studio Code).
+- .NET 10 SDK.
 - A valid Syncfusion Blazor license key for licensed deployments.
 
 ## Setup & Running Steps
