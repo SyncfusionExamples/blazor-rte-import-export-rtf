@@ -1,6 +1,6 @@
-# Blazor Rich Text Editor — Import & Export (RTF)
+# Blazor Rich Text Editor - Import & Export (RTF)
 
-A Blazor sample project showing RTF import and export using Syncfusion Rich Text Editor component.
+A Blazor sample project showing RTF import and export using Syncfusion [Blazor Rich Text Editor](https://www.syncfusion.com/rich-text-editor-sdk/blazor-rich-text-editor) component.
 
 ## Overview
 
@@ -8,36 +8,49 @@ This repository contains a minimal Blazor application that demonstrates how to i
 
 ## Features
 
-- Import RTF files into the Rich Text Editor.
-- Export editor content as RTF files for download or storage.
-- Demonstrates basic Syncfusion Rich Text Editor configuration in Blazor.
+- **RTF import support** - Demonstrates how to import Rich Text Format (RTF) documents into the Rich Text Editor for further editing.
+- **RTF export functionality** - Enables users to export Rich Text Editor content as RTF documents while preserving formatting.
+- **Round-trip document processing** - Supports a complete workflow for importing, editing, and exporting RTF content.
+- **Rich formatting preservation** - Retains text styles, fonts, headings, paragraphs, lists, and other formatting elements during import and export operations.
+- **File upload and Download integration** - Allows users to load RTF files into the editor and save modified content back to RTF format.
+- **Seamless content editing** - Enables imported RTF content to be viewed, edited, and enhanced using Rich Text Editor features.
+- **Document portability** - Facilitates content exchange between the Rich Text Editor and applications that support the RTF format.
+- **Legacy document compatibility** - Helps modern web applications work with existing RTF-based documents and workflows.
+- **Syncfusion Rich Text Editor integration** - Showcases RTF import and export capabilities available in the Syncfusion Blazor Rich Text Editor component.
 
 ## Prerequisites
 
-- Visual Studio 2026 (or Visual Studio Code).
-- .NET 10 SDK.
-- A valid Syncfusion Blazor license key for licensed deployments.
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-## Setup & Running Steps
+## How to run the project
 
-Installation
+**Visual Studio 2026**:
 
-```bash
-git clone https://github.com/SyncfusionExamples/blazor-rte-import-export-rtf
-cd blazor-rte-import-export-rtf
-```
+* Checkout this project to a location in your disk.
+* Open the project (`RTE_Import-Export RTF.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
 
-Restore NuGet packages
+**Visual Studio Code**:
+
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the (`RTE_Import-Export RTF.csproj`) file is located.
+* Restore the project dependencies:
 
 ```bash
 dotnet restore
 ```
 
-Run the application
+* Run the application:
 
 ```bash
 dotnet run
 ```
+
+Open the URL displayed in the terminal after the application starts.
 
 ## Usage
 
@@ -53,9 +66,12 @@ dotnet run
 
 This sample is provided for demonstration purposes. For issues, open an issue in the repository.
 
-## See also
+## References
 
-- [Online examples](https://blazor.syncfusion.com/demos/rich-text-editor/overview?theme=fluent2)
-- [Documentation](https://blazor.syncfusion.com/documentation/rich-text-editor/getting-started-webapp)
+- **Documentation**: https://help.syncfusion.com/rich-text-editor-sdk/blazor/rich-text-editor/import-export
 
->Looking for the full Blazor Rich Text Editor component overview, features, pricing, and documentation? Visit the [Blazor Rich Text Editor](https://www.syncfusion.com/blazor-components/blazor-rich-text-editor) page.
+- **Online examples**:
+    - https://blazor.syncfusion.com/demos/rich-text-editor/import-word?theme=fluent2
+    - https://blazor.syncfusion.com/demos/rich-text-editor/export-word?theme=fluent2
+
+>Looking for the full Blazor Rich Text Editor component overview, features, pricing, and documentation? Visit the [Blazor Rich Text Editor](https://www.syncfusion.com/rich-text-editor-sdk/blazor-rich-text-editor) page.
