@@ -1,4 +1,4 @@
-﻿using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Mvc;
 using Syncfusion.DocIO;
 using Syncfusion.DocIO.DLS;
 using System.Text.RegularExpressions;
@@ -36,7 +36,7 @@ namespace RTE_Import_Export_RTF.Data
 				
 				string extract = ExtractBodyContent(HtmlString);
 				var str = extract.Replace("\r\n", "");
-				Response.Headers.Add("rteValue", str);
+				Response.Headers.Append("rteValue", str);
 			}
 		}
 
